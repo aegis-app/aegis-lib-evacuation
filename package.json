@@ -1,0 +1,20 @@
+{
+  "name": "aegis-lib-evacuation",
+  "version": "0.1.0",
+  "description": "避難情報 (都道府県防災ポータル + Yahoo!天気・災害) の取り込みライブラリ (Aegis ハブ種別ライブラリ)",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "aegis-lib-core": "file:../aegis-lib-core"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
