@@ -1,6 +1,7 @@
 {
   "name": "aegis-lib-evacuation",
   "version": "0.1.1",
+  "license": "MIT",
   "description": "避難情報 (都道府県防災ポータル + Yahoo!天気・災害) の取り込みライブラリ (Aegis ハブ種別ライブラリ)",
   "type": "module",
   "main": "dist/src/index.js",
